@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="318" viewBox="0 0 1280 318" role="img" aria-labelledby="t d">
+  <title id="t">What we do</title>
+  <desc id="d">Growth services: Social media growth for creators, brands and businesses; Products and tools: Software that improves how online services are delivered and managed; Technology: Exploring analytics, automation and platform capabilities</desc>
+  <style>
+    @keyframes piece { from { transform: translate(var(--x), var(--y)); opacity: 0 } }
+    @keyframes rise { from { transform: translateY(14px); opacity: 0 } }
+    @keyframes breathe { 50% { opacity: .55 } }
+    @keyframes orbit { from { offset-distance: 0% } to { offset-distance: 100% } }
+    @keyframes travel { 0% { offset-distance: 0%; opacity: 0 } 8%, 92% { opacity: 1 } 100% { offset-distance: 100%; opacity: 0 } }
+    @keyframes roll { from { transform: translateY(var(--from)) } }
+    .piece { animation: piece 1.1s cubic-bezier(.2,.8,.2,1) backwards }
+    .rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) backwards }
+    .breathe { animation: breathe 6s ease-in-out infinite }
+    .orbit { offset-rotate: 0deg; animation: orbit linear infinite }
+    .packet { opacity: 0; animation: travel cubic-bezier(.45,0,.55,1) infinite }
+    .roll { animation: roll 1.8s cubic-bezier(.2,.8,.2,1) backwards }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b0730"/><stop offset="1" stop-color="#0a0214"/></linearGradient>
+    <radialGradient id="glowA"><stop offset="0" stop-color="#e04bff" stop-opacity=".34"/><stop offset="1" stop-color="#e04bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB"><stop offset="0" stop-color="#5216d4" stop-opacity=".62"/><stop offset="1" stop-color="#5216d4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e04bff"/><stop offset="1" stop-color="#5216d4"/></linearGradient>
+    <linearGradient id="brand" gradientUnits="userSpaceOnUse" x1="150" y1="85" x2="300" y2="376"><stop offset="0" stop-color="#ea55ff"/><stop offset=".5" stop-color="#9a2cff"/><stop offset="1" stop-color="#4a10d6"/></linearGradient>
+    <clipPath id="frame"><rect width="1280" height="318" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="318" fill="url(#bg)"/>
+<ellipse cx="12%" cy="0%" rx="60%" ry="95%" fill="url(#glowB)"/><ellipse cx="92%" cy="100%" rx="50%" ry="90%" fill="url(#glowA)" opacity=".6"/>
+<g class="rise" style="animation-delay:0.00s"><rect x="40" y="40" width="388" height="238" rx="18" fill="#1c0b30" stroke="#e29bff" stroke-opacity=".3"/><rect x="68" y="68" width="56" height="56" rx="15.7" fill="url(#tile)"/><g transform="translate(78.3 78.3) scale(1.47)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></g><text x="142" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="750" fill="#faf6ff" text-anchor="start">Growth services</text><text x="70" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#d9cdea" text-anchor="start">Social media growth for</text><text x="70" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#d9cdea" text-anchor="start">creators, brands and</text><text x="70" y="234" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#d9cdea" text-anchor="start">businesses</text></g>
+<g class="rise" style="animation-delay:0.12s"><rect x="446" y="40" width="388" height="238" rx="18" fill="#1c0b30" stroke="#e29bff" stroke-opacity=".3"/><rect x="474" y="68" width="56" height="56" rx="15.7" fill="url(#tile)"/><g transform="translate(484.3 78.3) scale(1.47)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.500 8h13l1 12h-15z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></g><text x="548" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="750" fill="#faf6ff" text-anchor="start">Products and tools</text><text x="476" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#d9cdea" text-anchor="start">Software that improves how</text><text x="476" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#d9cdea" text-anchor="start">online services are</text><text x="476" y="234" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#d9cdea" text-anchor="start">delivered and managed</text></g>
+<g class="rise" style="animation-delay:0.24s"><rect x="852" y="40" width="388" height="238" rx="18" fill="#1c0b30" stroke="#e29bff" stroke-opacity=".3"/><rect x="880" y="68" width="56" height="56" rx="15.7" fill="url(#tile)"/><g transform="translate(890.3 78.3) scale(1.47)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.800 5.200L19 10l-5.200 1.800L12 17l-1.800-5.200L5 10l5.200-1.800z"/><path d="M18.500 16v4"/><path d="M16.500 18h4"/></g><text x="954" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="750" fill="#faf6ff" text-anchor="start">Technology</text><text x="882" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#d9cdea" text-anchor="start">Exploring analytics,</text><text x="882" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#d9cdea" text-anchor="start">automation and platform</text><text x="882" y="234" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#d9cdea" text-anchor="start">capabilities</text></g>
+  </g>
+  <rect x=".5" y=".5" width="1279" height="317" rx="21.5" fill="none" stroke="#fff" stroke-opacity=".1"/>
+</svg>

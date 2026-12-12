@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="664" viewBox="0 0 720 664" role="img" aria-labelledby="t d">
+  <title id="t">By the numbers</title>
+  <desc id="d">20K+ customers in 2025 across our stores; 33 repositories public and private, forks not counted; 13 active right now pushed in the last 30 days</desc>
+  <style>
+    @keyframes piece { from { transform: translate(var(--x), var(--y)); opacity: 0 } }
+    @keyframes rise { from { transform: translateY(14px); opacity: 0 } }
+    @keyframes breathe { 50% { opacity: .55 } }
+    @keyframes orbit { from { offset-distance: 0% } to { offset-distance: 100% } }
+    @keyframes travel { 0% { offset-distance: 0%; opacity: 0 } 8%, 92% { opacity: 1 } 100% { offset-distance: 100%; opacity: 0 } }
+    @keyframes roll { from { transform: translateY(var(--from)) } }
+    .piece { animation: piece 1.1s cubic-bezier(.2,.8,.2,1) backwards }
+    .rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) backwards }
+    .breathe { animation: breathe 6s ease-in-out infinite }
+    .orbit { offset-rotate: 0deg; animation: orbit linear infinite }
+    .packet { opacity: 0; animation: travel cubic-bezier(.45,0,.55,1) infinite }
+    .roll { animation: roll 1.8s cubic-bezier(.2,.8,.2,1) backwards }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b0730"/><stop offset="1" stop-color="#0a0214"/></linearGradient>
+    <radialGradient id="glowA"><stop offset="0" stop-color="#e04bff" stop-opacity=".34"/><stop offset="1" stop-color="#e04bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB"><stop offset="0" stop-color="#5216d4" stop-opacity=".62"/><stop offset="1" stop-color="#5216d4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e04bff"/><stop offset="1" stop-color="#5216d4"/></linearGradient>
+    <linearGradient id="brand" gradientUnits="userSpaceOnUse" x1="150" y1="85" x2="300" y2="376"><stop offset="0" stop-color="#ea55ff"/><stop offset=".5" stop-color="#9a2cff"/><stop offset="1" stop-color="#4a10d6"/></linearGradient>
+    <clipPath id="frame"><rect width="720" height="664" rx="22"/></clipPath>
+    <clipPath id="digits0"><rect x="44" y="32" width="300" height="106"/></clipPath>
+    <clipPath id="digits1"><rect x="44" y="228" width="300" height="106"/></clipPath>
+    <clipPath id="digits2"><rect x="44" y="424" width="300" height="106"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="720" height="664" fill="url(#bg)"/>
+<ellipse cx="12%" cy="0%" rx="60%" ry="95%" fill="url(#glowB)"/><ellipse cx="92%" cy="100%" rx="50%" ry="90%" fill="url(#glowA)" opacity=".6"/>
+<g clip-path="url(#digits0)"><g class="roll" style="--from:240.0px;animation-delay:0.00s"><text x="79" y="-116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">0</text><text x="79" y="4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">1</text><text x="79" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">2</text></g><g class="roll" style="--from:0.0px;animation-delay:0.10s"><text x="141" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">0</text></g></g>
+<text x="178" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="55" font-weight="750" fill="#e29bff" text-anchor="start">K+</text>
+<text x="50" y="176.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="31" font-weight="650" fill="#faf6ff" text-anchor="start">customers in 2025</text>
+<text x="50" y="215.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="400" fill="#b6a7c7" text-anchor="start">across our stores</text>
+<g clip-path="url(#digits1)"><g class="roll" style="--from:360.0px;animation-delay:0.12s"><text x="79" y="-40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">0</text><text x="79" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">1</text><text x="79" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">2</text><text x="79" y="320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">3</text></g><g class="roll" style="--from:360.0px;animation-delay:0.22s"><text x="141" y="-40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">0</text><text x="141" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">1</text><text x="141" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">2</text><text x="141" y="320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">3</text></g></g>
+
+<text x="50" y="372.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="31" font-weight="650" fill="#faf6ff" text-anchor="start">repositories</text>
+<text x="50" y="411.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="400" fill="#b6a7c7" text-anchor="start">public and private, forks not counted</text>
+<g clip-path="url(#digits2)"><g class="roll" style="--from:120.0px;animation-delay:0.24s"><text x="79" y="396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">0</text><text x="79" y="516" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">1</text></g><g class="roll" style="--from:360.0px;animation-delay:0.34s"><text x="141" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">0</text><text x="141" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">1</text><text x="141" y="396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">2</text><text x="141" y="516" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="100" font-weight="800" fill="#faf6ff" text-anchor="middle">3</text></g></g>
+
+<text x="50" y="568.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="31" font-weight="650" fill="#faf6ff" text-anchor="start">active right now</text>
+<text x="50" y="607.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="400" fill="#b6a7c7" text-anchor="start">pushed in the last 30 days</text>
+<text x="672" y="644" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#a596b8" text-anchor="end">Updated Dec 12, 2026</text>
+  </g>
+  <rect x=".5" y=".5" width="719" height="663" rx="21.5" fill="none" stroke="#fff" stroke-opacity=".1"/>
+</svg>

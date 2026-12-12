@@ -1,0 +1,32 @@
+name: Update profile
+
+on:
+  schedule:
+    # One hour after the founder's profile collects the repository totals this one reads.
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: update-profile
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Refresh numbers and draw the SVGs
+        run: python scripts/art.py --refresh
+
+      - uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "chore: update profile numbers"
+          file_pattern: "data/metrics.json profile/assets/*.svg"
